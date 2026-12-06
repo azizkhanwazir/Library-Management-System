@@ -14,6 +14,20 @@ A desktop library circulation application built with Java Swing and MySQL. It ma
 
 There are no separate Fines, Reports, or user-management screens in the current application. Fines are shown during return processing. Books and members can be added, edited, searched, and deleted when they are not referenced by circulation history.
 
+## Screenshots
+
+| Login | Dashboard |
+| --- | --- |
+| ![Login](docs/screenshots/01-login.png) | ![Dashboard](docs/screenshots/02-dashboard.png) |
+
+| Books | Add Book |
+| --- | --- |
+| ![Books](docs/screenshots/03-books.png) | ![Add Book](docs/screenshots/04-add-book.png) |
+
+| Issue Book | Return Book |
+| --- | --- |
+| ![Issue Book](docs/screenshots/05-issue-book.png) | ![Return Book](docs/screenshots/06-return-book.png) |
+
 ## Technologies
 
 - Java 11 language/API target (build with JDK 11 or newer)
