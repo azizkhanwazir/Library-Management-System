@@ -1,0 +1,33 @@
+# Build output
+target/
+.m2-cache/
+out/
+bin/
+*.class
+
+# IntelliJ and other IDE metadata
+.idea/
+*.iml
+.vscode/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.properties
+!*.properties.example
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs and JVM crash dumps
+*.log
+hs_err_pid*
+
+# More IDE metadata
+.classpath
+.project
+.settings/
+*.iws
