@@ -28,6 +28,14 @@ There are no separate Fines, Reports, or user-management screens in the current 
 | --- | --- |
 | ![Issue Book](docs/screenshots/05-issue-book.png) | ![Return Book](docs/screenshots/06-return-book.png) |
 
+| Members | Issue Book (member list) |
+| --- | --- |
+| ![Members](docs/screenshots/07-members.png) | ![Issue Book member list](docs/screenshots/08-issue-book-members.png) |
+
+| Return confirmation |
+| --- |
+| ![Return confirmation](docs/screenshots/09-return-confirm.png) |
+
 ## Technologies
 
 - Java 11 language/API target (build with JDK 11 or newer)
